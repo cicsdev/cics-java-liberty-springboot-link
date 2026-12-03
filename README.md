@@ -5,12 +5,6 @@
 > **Version note:** This branch targets Spring Boot 4.x (Jakarta EE 11, Java 21+).
 > For Spring Boot 3.x see the [springboot/v3](../../tree/springboot/v3) branch.
 
-> **Pre-publish action required:**
-> **CICS Explorer SDK classpath entry** in
-> `cics-java-liberty-springboot-link-app/.classpath` references
-> `JE.JEE_V11_R0` (Jakarta EE 11). Verify the entry resolves in your installed
-> CICS Explorer SDK, then remove this notice.
-
 ## Overview
 
 This sample demonstrates how to link to a Spring Boot application running in a CICS Liberty JVM server from a CICS program. It is based on a Spring MVC application that provides both a web front-end and a CICS entry point using the Link to Liberty `@CICSProgram` annotation. The sample shows how both entry points can share the same application state.
